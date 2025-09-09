@@ -1,0 +1,42 @@
+Migrations/
+bin/
+obj/
+.DS_Store
+.vscode/
+
+# Environment files containing sensitive data
+.env
+.env.local
+.env.production
+.env.staging
+
+# Local development settings
+appsettings.Local.json
+appsettings.*.local.json
+
+# User secrets
+secrets.json
+
+# Log files
+*.log
+logs/
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage directory used by tools like istanbul
+coverage/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporary files
+*.tmp
+*.temp
